@@ -44,3 +44,32 @@
 .read-the-docs {
   color: #888;
 }
+
+
+.login-container {
+  max-width: 300px;
+  margin: 100px auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+}
+.login-container h2 {
+  text-align: center;
+}
+.login-container form div {
+  margin-bottom: 1rem;
+}
+.login-container label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.login-container input {
+  width: 100%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+.login-container button {
+  width: 100%;
+  padding: 0.5rem;
+}
